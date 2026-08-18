@@ -1,4 +1,4 @@
-#💻 Agendify — Wiki del Frontend
+# 💻 Agendify — Wiki del Frontend
 
 > “Organizá tu agenda, no tu caos.”
 
